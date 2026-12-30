@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sopheak Chantheany — Interactive Media &amp; Communication Portfolio</title>
+  <meta name="description" content="Explore the interactive portfolio of Sopheak Chantheany, Media & Communication student in Cambodia. Filmmaking, documentary production, photography, social media, podcasting, and campaign design." />
+  <meta property="og:title" content="Sopheak Chantheany — Portfolio 2026" />
+  <meta property="og:description" content="Social Media · Photography · Documentary · Podcast · Campaign Design. Click any project to explore full details, galleries, and links." />
+  <meta property="og:image" content="assets/about-portrait.webp" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231E88FF'/%3E%3Cstop offset='100%25' stop-color='%230B2E6B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='26'%3ESC%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts: Clean geometric display + readable body + crisp Khmer script support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient animated background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Floating Glass Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand" aria-label="Sopheak Chantheany Home">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">Sopheak</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#contact" class="nav-link nav-cta" data-section="contact">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow reveal">
+            <span class="pulse-dot"></span>
+            <span>Cambodia &bull; Portfolio 2026</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            <span class="hero-kicker">Hello, I'm</span>
+            <span class="gradient-text">Sopheak<br />Chantheany</span>
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            Media &amp; Communication Student crafting stories through
+            <strong>Social Media</strong>, <strong>Photography</strong>,
+            <strong>Documentary</strong>, and <strong>Campaign Design</strong>.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-glass">
+              <span>Let's Connect</span>
+            </a>
+          </div>
+
+          <div class="hero-tags reveal" id="heroTags">
+            <button class="hero-tag" data-jump-cat="social-media">Social Media</button>
+            <button class="hero-tag" data-jump-cat="photography">Photography</button>
+            <button class="hero-tag" data-jump-cat="video">Documentary</button>
+            <button class="hero-tag" data-jump-cat="podcast">Podcast</button>
+            <button class="hero-tag" data-jump-cat="design">Campaign Design</button>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" id="heroVisual">
+          <div class="viewfinder-card">
+            <span class="vf-corner vf-tl" aria-hidden="true"></span>
+            <span class="vf-corner vf-tr" aria-hidden="true"></span>
+            <span class="vf-corner vf-bl" aria-hidden="true"></span>
+            <span class="vf-corner vf-br" aria-hidden="true"></span>
+            <div class="vf-rec" aria-hidden="true"><span class="rec-dot"></span> REC &bull; 2026</div>
+            <img src="assets/hero-camera.webp" alt="Sopheak Chantheany holding her Canon EOS camera in a lotus field" class="hero-img" />
+            <div class="vf-meta" aria-hidden="true">
+              <span>RUPP &bull; DMC</span>
+              <span>Visual Storyteller</span>
+            </div>
+          </div>
+
+          <!-- Floating quick-stat chips -->
+          <div class="float-chip chip-1">
+            <span class="chip-icon">🎬</span>
+            <div>
+              <strong>8 Projects</strong>
+              <small>Click to explore details</small>
+            </div>
+          </div>
+          <div class="float-chip chip-2">
+            <span class="chip-icon">🏛️</span>
+            <div>
+              <strong>2 Internships</strong>
+              <small>NAC &amp; WEduabroad</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span>Scroll to explore</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">01 &bull; About Me</span>
+          <h2 class="section-title">Creative Storyteller in the Making</h2>
+          <p class="section-desc">Bridging visual craft, cultural heritage, and clear human communication.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo-wrap reveal">
+            <div class="about-frame">
+              <img src="assets/about-portrait.webp" alt="Portrait of Sopheak Chantheany wearing DMC polo shirt" />
+            </div>
+            <div class="about-badge">
+              <span class="badge-dot"></span>
+              <span>Open to Opportunities &amp; Internships</span>
+            </div>
+          </div>
+
+          <div class="about-body reveal">
+            <p class="about-lead" id="aboutBio"></p>
+
+            <div class="stats-grid" id="statsGrid"></div>
+
+            <div class="quick-contacts">
+              <a href="https://www.linkedin.com/search/results/all/?keywords=Sopheak%20Chantheany" target="_blank" rel="noopener noreferrer" class="info-pill">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                <span>LinkedIn: Sopheak Chantheany</span>
+              </a>
+              <div class="info-pill">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Phnom Penh, Cambodia</span>
+              </div>
+              <div class="info-pill">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email &amp; phone available on request</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERNSHIPS & EXPERIENCE -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">02 &bull; Experience</span>
+          <h2 class="section-title">Internships &amp; Work Experience</h2>
+          <p class="section-desc">Switch between internships to view roles, achievements, certificates, and related media work.</p>
+        </div>
+
+        <div class="exp-switcher reveal" role="tablist" aria-label="Internship Experience" id="expTabs"></div>
+
+        <div class="exp-panel-wrap reveal" id="expPanel"></div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE PROJECT SHOWCASE -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">03 &bull; Selected Work</span>
+          <h2 class="section-title">Explore Projects by Category</h2>
+          <p class="section-desc">Filter smoothly from one category to another, then click any card to open full details, photo galleries, and live links.</p>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Project Categories" id="categoryTabs"></div>
+
+        <div class="projects-count reveal" id="projectsCount">Showing 8 projects</div>
+
+        <!-- Animated Card Grid -->
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- TOOLS & SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">04 &bull; Capabilities</span>
+          <h2 class="section-title">Tools &amp; Soft Skills</h2>
+          <p class="section-desc">Everyday creative software and collaborative strengths that power every project.</p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skills-card reveal">
+            <h3 class="sub-heading">Creative &amp; Productivity Tools</h3>
+            <div class="tools-grid" id="toolsGrid"></div>
+          </div>
+
+          <div class="skills-card reveal">
+            <h3 class="sub-heading">Core Strengths &amp; Soft Skills</h3>
+            <div class="soft-skills-grid" id="softSkillsGrid"></div>
+
+            <div class="skills-note">
+              <span class="note-icon">✨</span>
+              <p>Always learning new storytelling formats, visual techniques, and web design fundamentals to stay sharp in modern digital media.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & TRAINING -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">05 &bull; Background</span>
+          <h2 class="section-title">Education &amp; Training</h2>
+          <p class="section-desc">Academic studies and specialized workshops in media, journalism, marketing, and web design.</p>
+        </div>
+
+        <div class="timeline" id="eduTimeline"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT / LET'S CONNECT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-content">
+            <span class="section-label light">06 &bull; Let's Connect</span>
+            <h2 class="contact-title">Let's Create Something Meaningful Together</h2>
+            <p class="contact-desc" id="closingBio"></p>
+
+            <div class="contact-methods">
+              <div class="contact-row">
+                <a href="https://www.linkedin.com/search/results/all/?keywords=Sopheak%20Chantheany" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <span class="c-icon">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                  </span>
+                  <div>
+                    <small>LinkedIn</small>
+                    <strong>Sopheak Chantheany</strong>
+                  </div>
+                </a>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-link">
+                  <span class="c-icon">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </span>
+                  <div>
+                    <small>Location</small>
+                    <strong>Phnom Penh, Cambodia</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-link">
+                  <span class="c-icon">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </span>
+                  <div>
+                    <small>Direct Contact</small>
+                    <strong>Email &amp; phone available via LinkedIn</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-photo">
+            <img src="assets/profile-casual.webp" alt="Sopheak Chantheany smiling" />
+            <div class="thank-you-tag">Thank You for Visiting!</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Sopheak Chantheany &bull; Media &amp; Communication Portfolio</span>
+      <a href="#home" class="back-top" id="backTop">
+        <span>Back to top</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m18 15-6-6-6 6"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-shell">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+
+      <div class="modal-body">
+        <!-- Left: Gallery Carousel -->
+        <div class="modal-gallery">
+          <div class="carousel-stage">
+            <img id="carouselImg" src="" alt="" />
+            <button class="zoom-btn" id="openLightbox" title="View full screen">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" x2="14" y1="3" y2="10"/><line x1="3" x2="10" y1="21" y2="14"/></svg>
+              <span>Zoom</span>
+            </button>
+            <button class="carousel-nav prev" id="carouselPrev" aria-label="Previous image">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="carousel-nav next" id="carouselNext" aria-label="Next image">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="carousel-counter" id="carouselCounter">1 / 1</div>
+          </div>
+          <p class="carousel-caption" id="carouselCaption"></p>
+          <div class="carousel-thumbs" id="carouselThumbs"></div>
+        </div>
+
+        <!-- Right: Project Details -->
+        <div class="modal-info">
+          <div class="modal-badges">
+            <span class="pill-cat" id="modalCategory"></span>
+            <span class="pill-origin" id="modalOrigin"></span>
+          </div>
+
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <p class="modal-khmer" id="modalKhmer"></p>
+
+          <div class="modal-meta-grid">
+            <div>
+              <span class="meta-k">My Role</span>
+              <strong id="modalRole"></strong>
+            </div>
+            <div>
+              <span class="meta-k">Format</span>
+              <strong id="modalType"></strong>
+            </div>
+            <div>
+              <span class="meta-k">Year</span>
+              <strong id="modalYear"></strong>
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <h3>Project Overview</h3>
+            <p id="modalDesc"></p>
+          </div>
+
+          <div class="modal-section">
+            <h3>What I Contributed</h3>
+            <p id="modalRoleDetails"></p>
+          </div>
+
+          <div class="modal-section modal-video-section" id="modalVideoSection" hidden>
+            <h3>Watch / Listen</h3>
+            <div class="video-embed-wrap" id="modalVideoWrap"></div>
+          </div>
+
+          <div class="modal-credits" id="modalCredits"></div>
+
+          <div class="modal-tags" id="modalTags"></div>
+
+          <div class="modal-links" id="modalLinks"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="proj-nav-btn" id="prevProjectBtn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"/></svg>
+          <div>
+            <small>Previous Project</small>
+            <strong id="prevProjectName"></strong>
+          </div>
+        </button>
+        <button class="proj-nav-btn next" id="nextProjectBtn">
+          <div>
+            <small>Next Project</small>
+            <strong id="nextProjectName"></strong>
+          </div>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULLSCREEN LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close fullscreen image">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <button class="lightbox-nav prev" id="lbPrev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <figure class="lightbox-fig">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCap"></figcaption>
+    </figure>
+    <button class="lightbox-nav next" id="lbNext" aria-label="Next image">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
