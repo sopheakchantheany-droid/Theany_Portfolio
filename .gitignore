@@ -1,0 +1,31 @@
+# Dependencies and helper tools
+node_modules/
+.tools/
+
+# Source presentation PDF (too large for Git)
+*.pdf
+
+# Video files (always embed from YouTube instead of uploading)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Environment files and secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+serviceAccountKey.json
+
+# Firebase local cache and logs
+.firebase/
+firebase-debug.log*
+ui-debug.log*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.log
